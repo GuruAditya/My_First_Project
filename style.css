@@ -1,0 +1,52 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.shape{
+    height: 200px;
+    width: 200px;
+    border: 3px;
+    border-color: black;
+    border-style: solid;
+    margin-top: 10px;
+    margin-left: 10px;
+    display: flex;
+    align-items: center ;
+    justify-content: center;
+
+}
+#damond{
+    rotate: 45deg;
+    margin: 50px;
+    height: 141px;
+    width: 141px;
+}
+#square:hover{
+    background-color: green;
+}
+#damond:hover{
+    background-color: blue;
+}
+#circle:hover{
+    background-color: red;
+}
+#circle{
+    border-radius: 50%;
+}
+h1{
+    font-style: normal;
+}
+#damond h1{
+    rotate: -45deg;
+}
